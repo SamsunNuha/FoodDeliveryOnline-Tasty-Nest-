@@ -1,0 +1,139 @@
+:root {
+    --brand-warning: #800000; /* Maroon */
+    --brand-warning-hover: #5a0000;
+    --bg-dark-premium: #121212;
+    --bg-card: #1e1e1e;
+    --text-primary: #ffffff;
+    --text-secondary: #a0a0a0;
+    --glass-bg: rgba(18, 18, 18, 0.85);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa; /* Light mode default, we can switch to dark */
+    color: #333;
+}
+
+.hero-section h1, .hero-section p {
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+}
+
+.font-stylish {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    color: #ffffff !important; /* White */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Add shadow for visibility on light areas */
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+}
+
+/* Premium Dark Classes & Custom Theme */
+.bg-dark-premium {
+    background-color: var(--bg-dark-premium) !important;
+}
+.bg-custom-theme {
+    background-color: #fbbc04 !important; /* The yellow/orange color provided */
+}
+.text-brand {
+    color: var(--brand-warning) !important;
+}
+.hover-warning:hover {
+    color: var(--brand-warning) !important;
+    transition: color 0.3s ease;
+}
+.hover-dark:hover {
+    color: #000 !important;
+    transition: color 0.3s ease;
+}
+
+/* Navbar / Glassmorphism */
+.glassmorphism {
+    background: rgba(251, 188, 4, 1) !important; /* Fully opaque */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.cart-icon {
+    transition: transform 0.2s ease;
+}
+.cart-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Buttons */
+.btn-warning {
+    background-color: var(--brand-warning);
+    border-color: var(--brand-warning);
+    font-weight: 600;
+    color: #fff !important;
+}
+.btn-warning:hover {
+    background-color: var(--brand-warning-hover);
+    border-color: var(--brand-warning-hover);
+}
+.btn-outline-warning {
+    color: var(--brand-warning);
+    border-color: var(--brand-warning);
+}
+.btn-outline-warning:hover {
+    background-color: var(--brand-warning);
+    color: #000;
+}
+
+/* Cards */
+.food-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.food-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    padding: 100px 0;
+    background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.hero-logo-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.05;
+    width: 500px;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.fade-in {
+    animation: fadeIn 0.6s ease forwards;
+}
